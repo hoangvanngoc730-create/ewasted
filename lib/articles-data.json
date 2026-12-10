@@ -1,36 +1,37 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "refurbished-vs-new-when-refurb-wins",
+    "title": "Refurbished vs New: When Certified Refurb Actually Wins",
+    "date": "2026-12-08",
+    "category": "refurb-comparisons",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "refurbished",
+      "electronics",
+      "comparison",
+      "savings"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "eWasted Editorial",
+    "featuredImage": "https://images.unsplash.com/photo-1582748298043-0c0d31aa506e?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxlbGVjdHJvbmljcyUyMHJlY3ljbGluZ3xlbnwwfDB8fHwxNzk2OTE3MzQ2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Certified refurbished can save 20-40% — or hand you someone else's problem. Here's the decision tree: which products to buy refurb, which to avoid, and the warranty terms that matter.",
+    "content": "# Refurbished vs New: When Certified Refurb Actually Wins\n\nThere's a reason refurb gear divides opinion: done right, it's the smartest purchase in electronics. Done wrong, it's someone else's broken thing with a discount. The difference comes down to three checks.\n\n## What \"Certified Refurbished\" Should Mean\n\n- **Repaired by the manufacturer or an authorised partner** — not a marketplace seller with a microfibre cloth\n- **Full functional testing** documented per unit\n- **A real warranty** — minimum 12 months\n- **Return window** identical or close to new-purchase terms\n\nManufacturer refurb programmes (Apple Certified Refurbished, Dell Outlet, Samsung Certified Re-Newed) tick all four. Random eBay listings marked \"refurbished\" tick none.\n\n## The Decision Tree\n\n| Product | Refurb verdict | Why |\n|---|---|---|\n| Smartphones (manufacturer refurb) | **Buy** | 25-30% off, new battery, full warranty |\n| Laptops (business lease returns) | **Buy** | Ex-corporate machines are serviced, not abused |\n| Headphones / earbuds | **Careful** | Hygiene + battery wear; new-warranty only |\n| SSDs / storage | **Avoid** | Wear is invisible; savings are small |\n| TVs | **Buy (manufacturer)** | Panel is the wear item; refurbs replace it |\n| Printers | **Avoid** | Head wear + ink economics defeat the discount |\n\n## The Numbers\n\nA manufacturer-refurb flagship phone at 30% off, with a new battery and 12-month warranty, is the same reliability bet as new — the depreciation is paid by the first owner, not you. That's the entire refurb thesis in one sentence.\n\n## The Three Questions Before You Click Buy\n\n1. **Who refurbished it?** Manufacturer or authorised — anything else is second-hand, whatever the listing says.\n2. **What's the warranty?** Under 12 months, the discount needs to be 40%+ to compensate.\n3. **What's the return policy?** No returns on refurb = walk away.\n\n## Verdict\n\nBuy refurb phones, laptops and TVs from manufacturer programmes. Buy new for storage, printers and in-ear audio. Follow those three lines and refurb stops being a gamble — it's just the same product with a stranger having paid the first year of depreciation.\n\n---\n\n*Cover photo: Photo by John Cameron on Unsplash*",
+    "rating": 4.4,
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "where-to-sell-old-phone-best-price",
+    "title": "Where to Sell Your Old Phone for the Best Price",
+    "date": "2026-12-09",
+    "category": "sell-your-tech",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "sell phone",
+      "trade-in",
+      "guide",
+      "ewaste"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "eWasted Editorial",
+    "featuredImage": "https://images.unsplash.com/photo-1675604550850-74e0b74ad7fd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxlbGVjdHJvbmljcyUyMHJlY3ljbGluZ3xlbnwwfDB8fHwxNzk2OTE3MzQ2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Trade-in programme vs marketplace vs refurb buyers: the real payout comparison, plus the data-wipe checklist to run before any phone leaves your hands.",
+    "content": "# Where to Sell Your Old Phone for the Best Price\n\nThat drawer of old phones is money — but where you sell decides whether it's a lot or a little. The spread between the best and worst channel regularly hits 40%.\n\n## The Three Channels, Honestly Compared\n\n| Channel | Payout | Effort | Risk |\n|---|---|---|---|\n| Marketplace (private sale) | Highest (100-110% of trade-in) | High — listings, messages, no-shows | Scams, payment disputes |\n| Trade-in programmes | Medium (70-85%) | Lowest — post it, done | Price cuts on \"condition issues\" |\n| Refurb buyback sites | Medium-high (80-95%) | Low — instant quote, free post | Quote revisions on arrival |\n\n**Marketplace** wins on price if your phone is spotless and you have patience for the process.\n\n**Trade-in** wins on convenience — especially bundled with a new purchase, where manufacturers routinely add bonus credit.\n\n**Buyback sites** are the pragmatic middle: locked quotes, free shipping, money in days.\n\n## The Tactics That Add 10-20%\n\n- **Unlock the phone** before selling — locked handsets lose significant value\n- **Include the box and cable** — the box alone adds real money with private buyers\n- **Sell 2-4 weeks before the successor model launches**, not after — depreciation is a cliff, not a slope\n- **Get quotes from three buyback sites the same day** — prices vary more than people expect\n- ** Photograph honestly for marketplace listings** — condition disputes are where private sales die\n\n## Before Any Phone Leaves Your Hands\n\n1. Sign out of all accounts (the activation lock kills resale value instantly)\n2. Factory reset with \"Erase All Content and Settings\"\n3. Remove SIM and memory cards\n4. Keep the IMEI until payment clears\n\n## The Environment Bonus\n\nEvery phone resold is a phone that doesn't enter the e-waste stream — and handset manufacturing is carbon-intensive enough that a second owner is genuinely the greenest upgrade you can buy. Getting paid for it is a rare alignment of incentives.\n\nSell the drawer. It's worth more than you think.\n\n---\n\n*Cover photo: Photo by Clark Gu on Unsplash*",
     "pinned": false
   }
 ]
