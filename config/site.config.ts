@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'sell-your-tech',
       description: 'Sell Your Tech articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Eco Tech Reviews',
+      slug: 'eco-tech-reviews',
+      description: 'Eco Tech Reviews articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Repair Guides',
+      slug: 'repair-guides',
+      description: 'Repair Guides articles and buying advice',
+    },
   ],
 };
 

@@ -32,5 +32,27 @@
       "phone resale value",
       "sell old laptop"
     ]
+  },
+  {
+    "slug": "eco-tech-reviews",
+    "name": "Eco Tech Reviews",
+    "keywords": [
+      "eco friendly gadgets review",
+      "sustainable tech products",
+      "green electronics guide",
+      "energy saving devices review",
+      "refurb eco impact"
+    ]
+  },
+  {
+    "slug": "repair-guides",
+    "name": "Repair Guides",
+    "keywords": [
+      "phone screen repair guide",
+      "battery replacement guide",
+      "common gadget repairs",
+      "right to repair explained",
+      "diy tech repair tools"
+    ]
   }
 ]
