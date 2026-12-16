@@ -6,7 +6,7 @@ category: "sell-your-tech"
 author: "eWasted Editorial"
 date: "2026-12-09"
 tags: ["sell phone", "trade-in", "guide", "ewaste"]
-featuredImage: "https://images.unsplash.com/photo-1675604550850-74e0b74ad7fd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxlbGVjdHJvbmljcyUyMHJlY3ljbGluZ3xlbnwwfDB8fHwxNzk2OTE3MzQ2fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/sell-your-tech/seed_c3c0afafab.jpg"
 ---
 
 # Where to Sell Your Old Phone for the Best Price

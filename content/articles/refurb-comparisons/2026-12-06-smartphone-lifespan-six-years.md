@@ -7,7 +7,7 @@ author: "eWasted Editorial"
 date: "2026-12-06"
 tags: ["smartphones", "longevity", "repair", "guide"]
 rating: 4.2
-featuredImage: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxvbGQlMjBlbGVjdHJvbmljcyUyMHJlcGFpcnxlbnwwfDB8fHwxNzk2OTE4ODcwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/refurb-comparisons/seed_b00734e6c6.jpg"
 ---
 
 # Smartphone Lifespan: How to Keep a Phone Six Years

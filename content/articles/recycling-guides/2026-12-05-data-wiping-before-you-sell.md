@@ -6,7 +6,7 @@ category: "recycling-guides"
 author: "eWasted Editorial"
 date: "2026-12-05"
 tags: ["data", "security", "guide", "selling"]
-featuredImage: "https://images.unsplash.com/photo-1563770660941-20978e870e26?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxvbGQlMjBlbGVjdHJvbmljcyUyMHJlcGFpcnxlbnwwfDB8fHwxNzk2OTE4ODcwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/recycling-guides/seed_88ffff2e35.jpg"
 ---
 
 # Data Wiping 101: Before You Sell, Donate or Recycle Anything

@@ -6,7 +6,7 @@ category: "recycling-guides"
 author: "eWasted Editorial"
 date: "2026-12-03"
 tags: ["ewaste", "recycling", "guide", "environment"]
-featuredImage: "https://images.unsplash.com/photo-1611396000732-f8c9a933424f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxvbGQlMjBlbGVjdHJvbmljcyUyMHJlcGFpcnxlbnwwfDB8fHwxNzk2OTE4ODcwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/recycling-guides/seed_e0499a1279.jpg"
 ---
 
 # E-Waste Recycling: What Actually Happens to Your Old Tech

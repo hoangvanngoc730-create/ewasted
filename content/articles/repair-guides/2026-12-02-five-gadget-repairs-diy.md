@@ -6,7 +6,7 @@ category: "repair-guides"
 author: "eWasted Editorial"
 date: "2026-12-02"
 tags: ["repair", "diy", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1581166397057-235af2b3c6dd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxyZXBhaXIlMjBlbGVjdHJvbmljcyUyMHRvb2xzfGVufDB8MHx8fDE3OTY5MjE4OTl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/repair-guides/seed_a2aabae7f9.jpg"
 ---
 
 # Five Gadget Repairs You Can Do Yourself

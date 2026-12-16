@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["laptops", "refurbished", "buying guide"]
 rating: 4.5
 price: "from £180"
-featuredImage: "https://images.unsplash.com/photo-1573399054516-90665ecc44be?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxvbGQlMjBlbGVjdHJvbmljcyUyMHJlcGFpcnxlbnwwfDB8fHwxNzk2OTE4ODcwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/refurb-comparisons/seed_755f4df399.jpg"
 ---
 
 # Refurb Laptop Buying: The Ex-Corporate Goldmine
