@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Refurb Comparisons',
       slug: 'refurb-comparisons',
-      description: 'Refurb Comparisons articles and buying advice',
+      description: 'Refurbished devices compared grade by grade',
     },
     {
       id: 'category-2',
-      name: 'Recycling Guides',
-      slug: 'recycling-guides',
-      description: 'Recycling Guides articles and buying advice',
+      name: 'Best Refurb Picks',
+      slug: 'best-refurb-picks',
+      description: 'Top refurbished buys by category and budget',
     },
     {
       id: 'category-3',
       name: 'Sell Your Tech',
       slug: 'sell-your-tech',
-      description: 'Sell Your Tech articles and buying advice',
+      description: 'Trade-in services compared on real payout',
     },
     {
       id: 'category-4',
       name: 'Eco Tech Reviews',
       slug: 'eco-tech-reviews',
-      description: 'Eco Tech Reviews articles and buying advice',
+      description: 'Sustainable gadgets that actually hold up',
     },
     {
       id: 'category-5',
       name: 'Repair Guides',
       slug: 'repair-guides',
-      description: 'Repair Guides articles and buying advice',
+      description: 'Repair vs replace: the honest maths',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

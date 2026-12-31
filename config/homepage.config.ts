@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["refurb","comparison"],
-    guides: ["recycling","guide","sell-your-tech"],
+    destinations: ["refurb","comparison","eco-tech","best-refurb"],
+    guides: ["guide","sell-your","repair"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Refurb, Recycle, Save',
-    heroFallbackDescription: 'Refurb comparisons, recycling guides and trade-in advice.',
-    heroCtaText: 'Read The Guide',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from eWasted.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Green Picks',
-    featuredTitle: 'Best Refurb Finds',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'Refurb Comparisons',
-    destinationsSubtitle: 'Certified refurbished electronics, side by side',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Best Refurb Picks tested side by side, priced honestly',
 
-    guidesEyebrow: 'Recycle',
-    guidesTitle: 'Recycling & Selling Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Green Tech Tips',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Sorting The Wires',
-    emptyStateDescription: 'Refurb comparisons and recycling guides are on the bench.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Waste Less, Save More',
-    newsletterDescription: 'Refurb finds and recycling tips, fortnightly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

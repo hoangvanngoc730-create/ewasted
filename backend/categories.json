@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "refurb-comparisons",
-    "name": "Refurb Comparisons",
-    "keywords": [
-      "refurbished vs new",
-      "best refurbished electronics",
-      "certified refurbished guide",
-      "refurb warranty comparison",
-      "where to buy refurbished",
-      "refurb phone review"
-    ]
-  },
-  {
-    "slug": "recycling-guides",
-    "name": "Recycling Guides",
-    "keywords": [
-      "how to recycle electronics",
-      "e waste disposal guide",
-      "battery recycling tips",
-      "old phone recycling",
-      "how to wipe data before selling"
-    ]
-  },
-  {
-    "slug": "sell-your-tech",
-    "name": "Sell Your Tech",
-    "keywords": [
-      "sell old phone guide",
-      "trade in comparison",
-      "best trade in deals",
-      "phone resale value",
-      "sell old laptop"
-    ]
-  },
-  {
-    "slug": "eco-tech-reviews",
-    "name": "Eco Tech Reviews",
-    "keywords": [
-      "eco friendly gadgets review",
-      "sustainable tech products",
-      "green electronics guide",
-      "energy saving devices review",
-      "refurb eco impact"
-    ]
-  },
-  {
-    "slug": "repair-guides",
-    "name": "Repair Guides",
-    "keywords": [
-      "phone screen repair guide",
-      "battery replacement guide",
-      "common gadget repairs",
-      "right to repair explained",
-      "diy tech repair tools"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "refurbished electronics and tech trade-ins",
+  "rss_sources": [
+    "https://www.techradar.com/rss",
+    "https://www.cnet.com/rss/news/",
+    "https://www.digitaltrends.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "refurb-comparisons",
+      "name": "Refurb Comparisons",
+      "keywords": [
+        "refurbished grade comparison",
+        "refurb vs new phone",
+        "certified refurbished worth it",
+        "refurb phone brand comparison",
+        "best refurb value picks"
+      ]
+    },
+    {
+      "slug": "best-refurb-picks",
+      "name": "Best Refurb Picks",
+      "keywords": [
+        "best refurbished phones",
+        "best refurb laptops",
+        "best value refurbished tech",
+        "best refurb tablets",
+        "refurb gaming gear picks"
+      ]
+    },
+    {
+      "slug": "sell-your-tech",
+      "name": "Sell Your Tech",
+      "keywords": [
+        "trade in service comparison",
+        "best trade in payout",
+        "selling phone options compared",
+        "trade in vs private sale",
+        "trade in value guide"
+      ]
+    },
+    {
+      "slug": "eco-tech-reviews",
+      "name": "Eco Tech Reviews",
+      "keywords": [
+        "eco gadget review",
+        "sustainable tech worth it",
+        "energy efficient device review",
+        "repairable phone review",
+        "eco tech comparison"
+      ]
+    },
+    {
+      "slug": "repair-guides",
+      "name": "Repair Guides",
+      "keywords": [
+        "repair vs replace guide",
+        "phone repair cost guide",
+        "battery replacement worth it",
+        "screen repair guide",
+        "right to repair explained"
+      ]
+    }
+  ]
+}
