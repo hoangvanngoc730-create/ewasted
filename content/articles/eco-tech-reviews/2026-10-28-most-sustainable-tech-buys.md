@@ -1,5 +1,5 @@
 ---
-title: "The Most Sustainable Tech Buys of 2026"
+title: "The Most Sustainable Tech Buys"
 slug: "most-sustainable-tech-buys"
 excerpt: "Sustainability in tech is mostly repairability and longevity — the purchases that actually reduce footprint, ranked by real impact rather than marketing green."
 category: "eco-tech-reviews"
