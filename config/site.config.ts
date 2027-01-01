@@ -11,7 +11,7 @@ export const siteConfig: SiteConfig = {
 
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://ewasted.co.uk',
 
-  contactEmail: 'contact@example.com',
+  contactEmail: 'info@ewasted.co.uk',
 
   categories: [
     {
